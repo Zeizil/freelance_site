@@ -1,196 +1,209 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <title>Your Name | Web Developer</title>
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Your Name | Freelance Web Developer</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            lilac: {
+              100: "#f5edff",
+              200: "#e9d8fd",
+              300: "#d8b4fe",
+              400: "#c084fc",
+              500: "#a855f7",
+              600: "#9333ea"
+            }
+          }
+        }
+      }
+    }
+  </script>
   <style>
-    /* Reset */
-    * {
-      margin: 0;
-      padding: 0;
-      box-sizing: border-box;
-      font-family: Arial, sans-serif;
+    html {
+      scroll-behavior: smooth;
     }
 
-    /* Background GIF */
     body {
-      color: #fff;
-      line-height: 1.6;
-      background: url("YOUR-GIF-HERE.gif") no-repeat center center fixed;
-      background-size: cover;
-    }
-
-    /* Dark overlay for readability */
-    body::before {
-      content: "";
-      position: fixed;
-      top: 0;
-      left: 0;
-      width: 100%;
-      height: 100%;
-      background: rgba(0, 0, 0, 0.6);
-      z-index: -1;
-    }
-
-    /* Header */
-    header {
-      position: fixed;
-      width: 100%;
-      top: 0;
-      left: 0;
-      background: rgba(0, 0, 0, 0.8);
-      padding: 15px 40px;
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      z-index: 1000;
-    }
-
-    header h1 {
-      font-size: 1.5rem;
-    }
-
-    nav a {
-      color: #fff;
-      margin-left: 20px;
-      text-decoration: none;
-      transition: color 0.3s;
-    }
-
-    nav a:hover {
-      color: #00d4ff;
-    }
-
-    /* Sections */
-    section {
-      padding: 100px 40px;
-      max-width: 1000px;
-      margin: auto;
-    }
-
-    /* Hero */
-    .hero {
-      text-align: center;
-      padding-top: 150px;
-    }
-
-    .hero h2 {
-      font-size: 2.5rem;
-      margin-bottom: 10px;
-    }
-
-    .hero p {
-      font-size: 1.2rem;
-      opacity: 0.9;
-    }
-
-    /* Portfolio */
-    .projects {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
-      gap: 20px;
-    }
-
-    .project-card {
-      background: rgba(255, 255, 255, 0.08);
-      padding: 20px;
-      border-radius: 12px;
-      transition: transform 0.3s, background 0.3s;
-    }
-
-    .project-card:hover {
-      transform: translateY(-5px);
-      background: rgba(255, 255, 255, 0.15);
-    }
-
-    .project-card h3 {
-      margin-bottom: 10px;
-    }
-
-    .project-card a {
-      color: #00d4ff;
-      text-decoration: none;
-    }
-
-    /* Contact */
-    .contact a {
-      color: #00d4ff;
-      text-decoration: none;
-    }
-
-    footer {
-      text-align: center;
-      padding: 20px;
-      font-size: 0.9rem;
-      opacity: 0.7;
+      background: url("YOUR-GIF-HERE.gif") center center / cover no-repeat fixed;
     }
   </style>
 </head>
+<body class="text-white min-h-screen relative">
 
-<body>
+  <!-- Dark overlay -->
+  <div class="fixed inset-0 bg-black/65 backdrop-blur-[1px] -z-10"></div>
 
   <!-- Header -->
-  <header>
-    <h1>Your Name</h1>
-    <nav>
-      <a href="#about">About</a>
-      <a href="#portfolio">Work</a>
-      <a href="#contact">Contact</a>
-    </nav>
+  <header class="fixed top-0 left-0 w-full z-50 border-b border-white/10 bg-black/40 backdrop-blur-md">
+    <div class="max-w-6xl mx-auto px-6 py-4 flex items-center justify-between">
+      <a href="#home" class="text-xl font-semibold tracking-wide text-white">
+        Your Name
+      </a>
+
+      <nav class="hidden md:flex gap-6 text-sm">
+        <a href="#about" class="hover:text-lilac-300 transition">About</a>
+        <a href="#services" class="hover:text-lilac-300 transition">Services</a>
+        <a href="#work" class="hover:text-lilac-300 transition">Work</a>
+        <a href="#contact" class="hover:text-lilac-300 transition">Contact</a>
+      </nav>
+    </div>
   </header>
 
   <!-- Hero -->
-  <section class="hero">
-    <h2>Freelance Web Developer</h2>
-    <p>I build and improve websites for small businesses.</p>
-  </section>
+  <section id="home" class="min-h-screen flex items-center">
+    <div class="max-w-6xl mx-auto px-6 w-full pt-24">
+      <div class="max-w-3xl">
+        <p class="uppercase tracking-[0.25em] text-sm text-lilac-200 mb-4">
+          Freelance Website Development
+        </p>
 
-  <!-- About -->
-  <section id="about">
-    <h2>About Me</h2>
-    <p>
-      I'm a freelance developer focused on helping businesses clean up,
-      modernize, and maintain their websites. I prioritize usability,
-      clarity, and practical results.
-    </p>
-  </section>
+        <h1 class="text-4xl md:text-6xl font-bold leading-tight mb-6">
+          Modern, reliable websites for small businesses and organizations.
+        </h1>
 
-  <!-- Portfolio -->
-  <section id="portfolio">
-    <h2>Selected Work</h2>
+        <p class="text-lg md:text-xl text-white/85 max-w-2xl mb-8">
+          I help businesses improve outdated websites, clean up content, and create a stronger online presence with a professional, practical approach.
+        </p>
 
-    <div class="projects">
-
-      <!-- Project 1 -->
-      <div class="project-card">
-        <h3>Client Website Name</h3>
-        <p>Brief description of what you improved or built.</p>
-        <a href="#" target="_blank">View Site →</a>
+        <div class="flex flex-wrap gap-4">
+          <a href="#work" class="inline-flex items-center rounded-full bg-lilac-500 hover:bg-lilac-400 text-white px-6 py-3 font-medium transition">
+            View My Work
+          </a>
+          <a href="#contact" class="inline-flex items-center rounded-full border border-lilac-300/50 hover:border-lilac-300 hover:bg-white/5 px-6 py-3 font-medium transition">
+            Get In Touch
+          </a>
+        </div>
       </div>
-
-      <!-- Project 2 -->
-      <div class="project-card">
-        <h3>Another Project</h3>
-        <p>Example: redesigned layout, improved performance, etc.</p>
-        <a href="#" target="_blank">View Site →</a>
-      </div>
-
-      <!-- Add more as needed -->
-
     </div>
   </section>
 
-  <!-- Contact -->
-  <section id="contact" class="contact">
-    <h2>Contact</h2>
-    <p>Email: <a href="mailto:youremail@example.com">youremail@example.com</a></p>
-    <p>GitHub: <a href="#">Your GitHub</a></p>
-  </section>
+  <!-- Main content -->
+  <main class="max-w-6xl mx-auto px-6 pb-20 space-y-24">
 
-  <footer>
-    <p>© 2026 Your Name</p>
+    <!-- About -->
+    <section id="about">
+      <div class="bg-white/10 border border-white/10 rounded-3xl p-8 md:p-10 shadow-2xl backdrop-blur-md">
+        <h2 class="text-3xl font-semibold mb-4 text-lilac-200">About Me</h2>
+        <p class="text-white/85 leading-8 max-w-3xl">
+          I build and improve websites with a focus on clarity, usability, and maintainability. My freelance work is centered on helping clients get their sites organized, updated, and ready to make a stronger impression online.
+        </p>
+      </div>
+    </section>
+
+    <!-- Services -->
+    <section id="services">
+      <div class="mb-8">
+        <h2 class="text-3xl font-semibold text-lilac-200 mb-3">Services</h2>
+        <p class="text-white/80 max-w-2xl">
+          A few ways I can help clients improve or maintain their websites.
+        </p>
+      </div>
+
+      <div class="grid md:grid-cols-3 gap-6">
+        <div class="bg-white/10 border border-white/10 rounded-2xl p-6 backdrop-blur-md hover:bg-white/15 transition">
+          <h3 class="text-xl font-semibold mb-3">Website Updates</h3>
+          <p class="text-white/80">
+            Refreshing pages, fixing outdated information, and improving overall presentation.
+          </p>
+        </div>
+
+        <div class="bg-white/10 border border-white/10 rounded-2xl p-6 backdrop-blur-md hover:bg-white/15 transition">
+          <h3 class="text-xl font-semibold mb-3">Layout Improvements</h3>
+          <p class="text-white/80">
+            Making sites easier to navigate and more visually polished across desktop and mobile.
+          </p>
+        </div>
+
+        <div class="bg-white/10 border border-white/10 rounded-2xl p-6 backdrop-blur-md hover:bg-white/15 transition">
+          <h3 class="text-xl font-semibold mb-3">Ongoing Maintenance</h3>
+          <p class="text-white/80">
+            Helping businesses keep their websites current, functional, and ready for seasonal needs.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Work -->
+    <section id="work">
+      <div class="mb-8">
+        <h2 class="text-3xl font-semibold text-lilac-200 mb-3">Selected Work</h2>
+        <p class="text-white/80 max-w-2xl">
+          Add links to websites you’ve worked on, along with a quick explanation of what you contributed.
+        </p>
+      </div>
+
+      <div class="grid md:grid-cols-2 gap-6">
+
+        <article class="bg-white/10 border border-white/10 rounded-2xl p-6 backdrop-blur-md hover:-translate-y-1 hover:bg-white/15 transition">
+          <p class="text-sm uppercase tracking-wider text-lilac-200 mb-2">Project One</p>
+          <h3 class="text-2xl font-semibold mb-3">Client Website Name</h3>
+          <p class="text-white/80 mb-5">
+            Briefly describe the work you did here — for example, updating content, improving layout, reorganizing navigation, or refreshing the site’s design.
+          </p>
+          <a href="#" target="_blank" class="inline-flex items-center text-lilac-300 hover:text-lilac-200 font-medium transition">
+            Visit Website →
+          </a>
+        </article>
+
+        <article class="bg-white/10 border border-white/10 rounded-2xl p-6 backdrop-blur-md hover:-translate-y-1 hover:bg-white/15 transition">
+          <p class="text-sm uppercase tracking-wider text-lilac-200 mb-2">Project Two</p>
+          <h3 class="text-2xl font-semibold mb-3">Another Website</h3>
+          <p class="text-white/80 mb-5">
+            Add a short summary of what made this project valuable. Keep it practical and client-focused.
+          </p>
+          <a href="#" target="_blank" class="inline-flex items-center text-lilac-300 hover:text-lilac-200 font-medium transition">
+            Visit Website →
+          </a>
+        </article>
+
+        <article class="bg-white/10 border border-white/10 rounded-2xl p-6 backdrop-blur-md hover:-translate-y-1 hover:bg-white/15 transition">
+          <p class="text-sm uppercase tracking-wider text-lilac-200 mb-2">Project Three</p>
+          <h3 class="text-2xl font-semibold mb-3">Business or Organization Name</h3>
+          <p class="text-white/80 mb-5">
+            You can also mention specific improvements like mobile responsiveness, content cleanup, or design consistency.
+          </p>
+          <a href="#" target="_blank" class="inline-flex items-center text-lilac-300 hover:text-lilac-200 font-medium transition">
+            Visit Website →
+          </a>
+        </article>
+
+        <article class="bg-white/10 border border-dashed border-lilac-300/40 rounded-2xl p-6 backdrop-blur-md">
+          <p class="text-sm uppercase tracking-wider text-lilac-200 mb-2">Future Project</p>
+          <h3 class="text-2xl font-semibold mb-3">Your Next Client Here</h3>
+          <p class="text-white/70 mb-5">
+            Leave this as a placeholder for future freelance work.
+          </p>
+          <span class="inline-flex items-center text-white/50 font-medium">
+            Coming Soon
+          </span>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact">
+      <div class="bg-gradient-to-r from-lilac-500/20 to-transparent border border-lilac-300/20 rounded-3xl p-8 md:p-10 backdrop-blur-md">
+        <h2 class="text-3xl font-semibold mb-4 text-lilac-200">Contact</h2>
+        <p class="text-white/85 mb-6 max-w-2xl">
+          Interested in working together or need help improving an existing website? Feel free to reach out.
+        </p>
+
+        <div class="space-y-2 text-white/85">
+          <p>Email: <a href="mailto:youremail@example.com" class="text-lilac-300 hover:text-lilac-200 transition">youremail@example.com</a></p>
+          <p>GitHub: <a href="#" class="text-lilac-300 hover:text-lilac-200 transition">Your GitHub Profile</a></p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="border-t border-white/10 py-6 px-6 text-center text-white/50 text-sm">
+    © 2026 Your Name. All rights reserved.
   </footer>
 
 </body>
